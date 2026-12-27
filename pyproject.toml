@@ -1,0 +1,12 @@
+[project]
+name = "knest"
+version = "1.0.0"
+description = "KNEST: Personal Hub with Calculator, Circuit Toolkit, Calendar, Money & Vault"
+requires-python = ">=3.10"
+dependencies = [
+    "flet",
+]
+
+[tool.flet]
+org = "com.kirthik.knest"
+product = "KNEST"
