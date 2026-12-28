@@ -9,7 +9,7 @@ dependencies = [
 
 [tool.flet]
 org = "com.kirthik.knest"
-product = "KNEST"
+product = "knest"
 
 [tool.flet.icons]
 android = "assets/icon.png"
